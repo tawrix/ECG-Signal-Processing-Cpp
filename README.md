@@ -45,6 +45,6 @@ This project implements a basic ECG signal processing pipeline using C++. It pro
 
 This project provided practical experience with C++ programming, digital signal processing, handling real-world signal data, and implementing basic signal analysis techniques.
 
-#How to Compile 
+# to Compile : 
 g++ -std=c++17 main.cpp -o ecg_analysis
 ./ecg_analysis
